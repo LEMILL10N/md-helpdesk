@@ -1,9 +1,0 @@
-.git
-.env
-node_modules
-vendor
-storage/logs/*
-database/database.sqlite
-public/build
-bootstrap/cache/*
-tests
